@@ -1,10 +1,10 @@
 import express from 'express';
-const app = express();
+const api= express();
 
-app.get('/', (req, res) => {
+api.get('/', (req, res) => {
   res.send('API funcionando!');
 });
 
-app.listen(3000, () => {
+api.listen(3000, () => {
   console.log('Servidor teste rodando na porta 3000');
 });
